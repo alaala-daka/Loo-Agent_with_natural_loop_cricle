@@ -11,4 +11,5 @@ dependencies = [
     "langchain-deepseek>=1.1.0",
     "langgraph>=1.2.10",
     "langgraph-cli[inmem]>=0.4.31",
+    "tavily>=1.1.0",
 ]
